@@ -1,0 +1,45 @@
+[06-Apr-2026 03:20:52 Europe/Berlin] [record_transaction] Unexpected error during transaction save | {"exception":"Duplicate entry '0' for key 'PRIMARY'","file":"C:\\xampp\\htdocs\\StTherese_Appointment\\php\\db.php","line":124}
+[06-Apr-2026 03:21:45 Europe/Berlin] [record_transaction] Request started | {"method":"POST","post_keys":["appointment_id","amount","method","reference_number"]}
+[06-Apr-2026 03:21:45 Europe/Berlin] [record_transaction] Auth check passed | {"user_id":10}
+[06-Apr-2026 03:21:45 Europe/Berlin] [record_transaction] Input parsed | {"appointmentId":10310,"amount":500,"method":"GCash"}
+[06-Apr-2026 03:21:45 Europe/Berlin] [record_transaction] Online payment setting retrieved | {"onlinePaymentEnabled":1}
+[06-Apr-2026 03:21:45 Europe/Berlin] [record_transaction] Unexpected error during transaction save | {"exception":"Duplicate entry '0' for key 'PRIMARY'","file":"C:\\xampp\\htdocs\\StTherese_Appointment\\php\\db.php","line":124}
+[06-Apr-2026 03:23:13 Europe/Berlin] [record_transaction] Request started | {"method":"POST","post_keys":["appointment_id","amount","method","reference_number"]}
+[06-Apr-2026 03:23:13 Europe/Berlin] [record_transaction] Auth check passed | {"user_id":10}
+[06-Apr-2026 03:23:13 Europe/Berlin] [record_transaction] Input parsed | {"appointmentId":10310,"amount":500,"method":"GCash"}
+[06-Apr-2026 03:23:13 Europe/Berlin] [record_transaction] Online payment setting retrieved | {"onlinePaymentEnabled":1}
+[06-Apr-2026 03:23:13 Europe/Berlin] [record_transaction] Walk-in method check | {"method":"GCash","isWalkinMethod":false}
+[06-Apr-2026 03:23:13 Europe/Berlin] [record_transaction] Appointment lookup executed | {"exec_result":true,"db_error":""}
+[06-Apr-2026 03:23:13 Europe/Berlin] [record_transaction] Appointment lookup result | {"appointment_found":true,"user_match":true}
+[06-Apr-2026 03:23:13 Europe/Berlin] [record_transaction] About to call recordTransaction | {"appointmentId":10310,"userId":10,"amount":500,"method":"GCash","status":"pending","reference":"dsdddw"}
+[06-Apr-2026 03:23:13 Europe/Berlin] [record_transaction] Unexpected error during transaction save | {"exception":"Duplicate entry '0' for key 'PRIMARY'","file":"C:\\xampp\\htdocs\\StTherese_Appointment\\php\\db.php","line":134}
+[06-Apr-2026 03:24:27 Europe/Berlin] [record_transaction] Request started | {"method":"POST","post_keys":["appointment_id","amount","method","reference_number"]}
+[06-Apr-2026 03:24:27 Europe/Berlin] [record_transaction] Auth check passed | {"user_id":10}
+[06-Apr-2026 03:24:27 Europe/Berlin] [record_transaction] Input parsed | {"appointmentId":10310,"amount":500,"method":"GCash"}
+[06-Apr-2026 03:24:27 Europe/Berlin] [record_transaction] Online payment setting retrieved | {"onlinePaymentEnabled":1}
+[06-Apr-2026 03:24:27 Europe/Berlin] [record_transaction] Walk-in method check | {"method":"GCash","isWalkinMethod":false}
+[06-Apr-2026 03:24:27 Europe/Berlin] [record_transaction] Appointment lookup executed | {"exec_result":true,"db_error":""}
+[06-Apr-2026 03:24:27 Europe/Berlin] [record_transaction] Appointment lookup result | {"appointment_found":true,"user_match":true}
+[06-Apr-2026 03:24:27 Europe/Berlin] [record_transaction] About to call recordTransaction | {"appointmentId":10310,"userId":10,"amount":500,"method":"GCash","status":"pending","reference":"sq32242"}
+[06-Apr-2026 03:24:27 Europe/Berlin] [record_transaction] recordTransaction returned | {"result":true,"db_error":""}
+[06-Apr-2026 03:24:27 Europe/Berlin] [record_transaction] Payment successfully recorded | []
+[06-Apr-2026 03:25:24 Europe/Berlin] [record_transaction] Request started | {"method":"POST","post_keys":["appointment_id","amount","method","reference_number"]}
+[06-Apr-2026 03:25:24 Europe/Berlin] [record_transaction] Auth check passed | {"user_id":10}
+[06-Apr-2026 03:25:24 Europe/Berlin] [record_transaction] Input parsed | {"appointmentId":10311,"amount":500,"method":"Bank - BPI"}
+[06-Apr-2026 03:25:24 Europe/Berlin] [record_transaction] Online payment setting retrieved | {"onlinePaymentEnabled":1}
+[06-Apr-2026 03:25:24 Europe/Berlin] [record_transaction] Walk-in method check | {"method":"Bank - BPI","isWalkinMethod":false}
+[06-Apr-2026 03:25:24 Europe/Berlin] [record_transaction] Appointment lookup executed | {"exec_result":true,"db_error":""}
+[06-Apr-2026 03:25:24 Europe/Berlin] [record_transaction] Appointment lookup result | {"appointment_found":true,"user_match":true}
+[06-Apr-2026 03:25:24 Europe/Berlin] [record_transaction] About to call recordTransaction | {"appointmentId":10311,"userId":10,"amount":500,"method":"Bank - BPI","status":"pending","reference":"dwfff"}
+[06-Apr-2026 03:25:24 Europe/Berlin] [record_transaction] recordTransaction returned | {"result":true,"db_error":""}
+[06-Apr-2026 03:25:24 Europe/Berlin] [record_transaction] Payment successfully recorded | []
+[08-Apr-2026 13:57:34 Europe/Berlin] [record_transaction] Request started | {"method":"POST","post_keys":["appointment_id","amount","method","reference_number"]}
+[08-Apr-2026 13:57:34 Europe/Berlin] [record_transaction] Auth check passed | {"user_id":18}
+[08-Apr-2026 13:57:34 Europe/Berlin] [record_transaction] Input parsed | {"appointmentId":10315,"amount":15000,"method":"GCash"}
+[08-Apr-2026 13:57:34 Europe/Berlin] [record_transaction] Online payment setting retrieved | {"onlinePaymentEnabled":1}
+[08-Apr-2026 13:57:34 Europe/Berlin] [record_transaction] Walk-in method check | {"method":"GCash","isWalkinMethod":false}
+[08-Apr-2026 13:57:34 Europe/Berlin] [record_transaction] Appointment lookup executed | {"exec_result":true,"db_error":""}
+[08-Apr-2026 13:57:34 Europe/Berlin] [record_transaction] Appointment lookup result | {"appointment_found":true,"user_match":true}
+[08-Apr-2026 13:57:34 Europe/Berlin] [record_transaction] About to call recordTransaction | {"appointmentId":10315,"userId":18,"amount":15000,"method":"GCash","status":"pending","reference":"nuhguyttt"}
+[08-Apr-2026 13:57:34 Europe/Berlin] [record_transaction] recordTransaction returned | {"result":true,"db_error":""}
+[08-Apr-2026 13:57:34 Europe/Berlin] [record_transaction] Payment successfully recorded | []

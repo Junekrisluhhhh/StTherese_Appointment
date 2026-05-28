@@ -1,0 +1,9 @@
+RewriteEngine On
+RewriteBase /
+
+# Redirect root to php/index.php
+RewriteRule ^$ /php/index.php [L,R=302]
+
+# Route root-level PHP requests to the php folder
+RewriteCond %{REQUEST_URI} !^/php/
+RewriteRule ^([^/]+\.php)$ /php/$1 [L,QSA]
